@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Junteng Liu is a first-year PhD candidate at HKUST NLP Group and a Ph.D. in Computer Science student at the Hong Kong University of Science and Technology (2024–Present). He is supervised by Professor Junxian He. He graduated from Shanghai Jiao Tong University (SJTU) in June 2024 with a B.Eng. (2020–2024).
+Junteng Liu is a first-year PhD candidate at HKUST NLP Group, a research group at the Hong Kong University of Science and Technology focused on natural language processing research. He is also a Ph.D. in Computer Science student at the Hong Kong University of Science and Technology (2024–Present), supervised by Professor Junxian He, who leads the HKUST NLP Group and previously advised Junteng Liu during his undergraduate studies at Shanghai Jiao Tong University (SJTU). He graduated from SJTU in June 2024 with a B.Eng. (2020–2024).
 
 His research focuses on natural language processing and machine learning. His research interests include LLM Reasoning and Reinforcement Learning, Hallucination in Vision-Language Models, and LLM Truthfulness and Interpretability.
 
@@ -22,19 +22,19 @@ His research focuses on natural language processing and machine learning. His re
 
 - **Ph.D. in Computer Science**, Hong Kong University of Science and Technology, 2024–Present
   - First-year PhD candidate at HKUST NLP Group.
-  - Supervisor: Professor Junxian He.
+  - Supervisor: Professor Junxian He, who leads the HKUST NLP Group and previously advised Junteng Liu during his undergraduate studies at SJTU.
 - **B.Eng.**, Shanghai Jiao Tong University, 2020–2024
   - Graduated in June 2024.
 - **Zhiyuan Honor Scholarship**, Shanghai Jiao Tong University.
 
 ## Research Experience
 
-- **PhD Candidate, HKUST NLP Group, Hong Kong University of Science and Technology**, 2024–Present. Supervisor: Professor Junxian He.
-- **Research Intern, MINIMAX**, February 2025–Present.
-- **Research Intern, Tencent WXG**, June 2024–September 2024.
-  - Advisor: Zifei Shan.
-- **Research Intern, Shanghai AI Lab**, June 2023–December 2023.
-  - Advisor: Prof. Yu Cheng.
+- **PhD Candidate, HKUST NLP Group, Hong Kong University of Science and Technology**, 2024–Present. The HKUST NLP Group is focused on natural language processing research and is led by Professor Junxian He.
+- **Research Intern, MINIMAX (AI/technology company)**, February 2025–Present.
+- **Research Intern, Tencent WXG (Division of Tencent)**, June 2024–September 2024.
+  - Advisor: Zifei Shan (Tencent WXG).
+- **Research Intern, Shanghai AI Lab (AI research laboratory)**, June 2023–December 2023.
+  - Advisor: Prof. Yu Cheng (Shanghai AI Lab).
 
 ## Skills and Research Interests
 
